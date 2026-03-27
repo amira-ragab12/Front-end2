@@ -1,0 +1,50 @@
+<div class="container">
+  <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+
+    <a routerLink="/home" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+      <span class="fs-4">logo</span>
+    </a>
+
+    <ul class="nav nav-pills">
+
+      <li class="nav-item">
+        <a routerLink="/home" routerLinkActive="active" class="nav-link active" aria-current="page">Home</a>
+      </li>
+
+      <li class="nav-item">
+        <a routerLink="/products" routerLinkActive="active" class="nav-link">Products</a>
+      </li>
+
+      <li class="nav-item">
+        <a routerLink="/categories" routerLinkActive="active" class="nav-link">Categories</a>
+      </li>
+
+
+      <li class="nav-item">
+        <a routerLink="/cart" routerLinkActive="active" class="nav-link">Cart</a>
+      </li>
+@if(userData){
+
+  <li class="nav-item">
+    <a routerLink="/order" routerLinkActive="active" class="nav-link">My Orders</a>
+  </li>
+      <li class="nav-item">
+        <a href="" class="nav-link"> Welcome {{userData.name}},</a>
+        <a routerLink='account' routerLinkActive='active' class="nav-link">Account</a>
+      </li>
+      <li class="nav-item">
+        <button class='btn btn-light' (click)="logout()">
+          logout
+        </button>
+      </li>
+      }
+      @else{
+      <li class="nav-item"><a routerLink='/login' routerLinkActive='active' class="nav-link">Login</a></li>
+      <li class="nav-item"><a routerLink='/signup' routerLinkActive='active' class="nav-link">Sign Up</a></li>
+      }
+
+    </ul>
+
+  </header>
+</div>
+

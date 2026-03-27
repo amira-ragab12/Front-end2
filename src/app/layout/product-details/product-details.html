@@ -1,0 +1,14 @@
+@if(myProduct){
+<h1>{{myProduct.name}}</h1>
+<img [src] ="staticLink + '/' + myProduct.imgURL">
+
+<p>{{(myProduct).desc}}</p>
+<p>price:{{(myProduct).price}}</p>
+<button class="btn btn-primary" (click)="addToCart()">Add to Cart</button>
+
+<h3>Related Products</h3>
+
+<!-- @for (product of products; track product) {
+    <app-product [myProduct]="product"></app-product>
+} -->
+}

@@ -1,0 +1,14 @@
+<h2 *ngIf="category">Category: {{ category }}</h2>
+<h3 *ngIf="subCategory">Sub-category: {{ subCategory }}</h3>
+
+<div *ngIf="products.length > 0">
+<ng-container *ngFor="let product of products"><a routerLink="/productdetailes/{{product.slug}}"><div class="product-card">
+    <h4>{{ product.name }}</h4>
+    <p>Price: {{ product.price }}</p>
+    <img [src]="fileLink + product.imgURL" [alt] ="fileLink + product.imgURL">
+  </div></a>
+  </ng-container>
+
+</div>
+
+<p *ngIf="products.length === 0">No products available.</p>

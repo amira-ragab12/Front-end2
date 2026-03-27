@@ -1,0 +1,24 @@
+/* 🔥 Hero */
+.hero {
+  height: 80vh;
+  background: url('https://images.unsplash.com/photo-1541099649105-f69ad21f3246') center/cover no-repeat;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero div {
+  position: relative;
+  z-index: 2;
+}
+
+/* 🎯 Offer */
+.offer {
+  background: linear-gradient(to right, #000000, #434343);
+  padding: 40px;
+}
